@@ -8,7 +8,7 @@
 > [Hoiyeong Jin†](https://myyzzzoooo.github.io/), [Hyojin Jang†](https://whit3snow.github.io/), [Junha Hyung†](https://junhahyung.github.io/), [Jeongho Kim†](https://scholar.google.co.kr/citations?user=4SCCBFwAAAAJ&hl=ko), [Kinam Kim](https://kinam0252.github.io/), [Dongjin Kim](https://k00dj-19.github.io/), [Huijin Choi](http://www.linkedin.com/in/huijin-choi-45490a13b), [Hyeonji Kim](https://www.linkedin.com/in/hyeonji-kim-200a3a169), and [Jaegul Choo](https://sites.google.com/site/jaegulchoo/)
 > 
 > **KAIST AI, SK Telecom**  
-> arXiv 2025. († indicates equal contribution)
+> arXiv 2026. († indicates equal contribution)
 
 ## 🎬 Teaser Video
 
